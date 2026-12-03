@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/finch-badge.svg" alt="finch logo" width="220" />
+  <img src="assets/finch-banner.svg" alt="finch logo" width="800" />
 </p>
 
 # finch
